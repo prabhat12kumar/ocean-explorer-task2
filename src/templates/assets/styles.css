@@ -1,0 +1,43 @@
+body{
+
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.4Cys6MN3CS6FmNnaEFcNhAHaE7?w=760&h=506&rs=1&pid=ImgDetMain&o=7&rm=3);
+    
+}
+
+html {
+   
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* Navbar & Footer semi-transparent so background shows through */
+.navbar, footer {
+  background: rgba(0,0,0,0.55) !important;
+  border-radius: 10px;
+}
+
+/* Hero Section Styling */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgb(27, 155, 219);
+  font-weight: bold;
+}
+
+/* Main content spacing */
+main {
+  padding: 50px 15px;
+  
+}
+
+/* Text shadow for readability */
+h1, h2, h3, p, li {
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
